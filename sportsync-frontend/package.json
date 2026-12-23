@@ -7,9 +7,16 @@
     "dev": "vite --port 5174",
     "build": "vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predev": "node scripts/prepare-pose.mjs",
+    "prebuild": "node scripts/prepare-pose.mjs",
+    "typecheck": "tsc -p tsconfig.mvp.json",
+    "test": "node --test tests/mvp.test.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/space-grotesk": "5.3.1",
+    "@mediapipe/tasks-vision": "0.10.32",
     "lucide-react": "^1.33.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
@@ -23,8 +30,10 @@
     "@vitejs/plugin-react": "^6.0.4",
     "autoprefixer": "^10.5.4",
     "oxlint": "^1.75.0",
+    "playwright": "1.61.1",
     "postcss": "^8.5.26",
     "tailwindcss": "^4.3.3",
+    "typescript": "5.9.3",
     "vite": "^8.2.0"
   }
 }

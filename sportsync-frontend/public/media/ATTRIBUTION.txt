@@ -1,0 +1,19 @@
+Krid.ai demonstration media and model
+
+Situps-tokyoarea-2018.webm by Nesnad. Cropped, brightened, resized, re-encoded and muted for the bundled practice clip.
+Source https://commons.wikimedia.org/wiki/File:Situps-tokyoarea-2018.webm
+License https://creativecommons.org/licenses/by/4.0/
+
+Straight Leg Shuffle to Sprint by CPT Matthew Holfinger, DVIDS public-domain footage. A muted, cropped excerpt demonstrates line crossing without a calibrated distance.
+Source https://www.dvidshub.net/video/699154/straight-leg-shuffle-sprint
+DVIDS reuse conditions https://www.dvidshub.net/about/copyright
+
+assessment-field.webp is an AI-generated illustrative photograph for Krid.ai.
+
+MediaPipe Pose Landmarker Lite, Google LLC, Apache License 2.0.
+Source https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task
+Documentation https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker
+License https://www.apache.org/licenses/LICENSE-2.0.txt
+
+Inter and Space Grotesk are distributed under the SIL Open Font License 1.1.
+Sources https://github.com/rsms/inter and https://github.com/floriankarsten/space-grotesk
